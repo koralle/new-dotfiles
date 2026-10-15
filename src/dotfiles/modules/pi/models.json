@@ -1,0 +1,55 @@
+{
+  "$schema": "https://pi.dev/schemas/models.schema.json",
+  "providers": {
+    "ollama-cloud": {
+      "name": "Ollama Cloud",
+      "baseUrl": "https://ollama.com/v1",
+      "api": "openai-completions",
+      "apiKey": "$OLLAMA_API_KEY",
+      "models": [
+        {
+          "id": "deepseek-v4.1-flash",
+          "name": "DeepSeek v4.1 Flash (Ollama Cloud)",
+          "reasoning": true,
+          "input": ["text", "image"],
+          "contextWindow": 1000000,
+          "cost": { "input": 0.15, "output": 0.60, "cacheRead": 0.003, "cacheWrite": 0 },
+          "compat": {
+            "supportsDeveloperRole": false,
+            "maxTokensField": "max_tokens",
+            "supportsReasoningEffort": true,
+            "thinkingFormat": "openai"
+          }
+        },
+        {
+          "id": "glm-5.4",
+          "name": "GLM 5.4 (Ollama Cloud)",
+          "reasoning": true,
+          "input": ["text", "image"],
+          "contextWindow": 1000000,
+          "cost": { "input": 0.15, "output": 0.60, "cacheRead": 0.003, "cacheWrite": 0 },
+          "compat": {
+            "supportsDeveloperRole": false,
+            "maxTokensField": "max_tokens",
+            "supportsReasoningEffort": true,
+            "thinkingFormat": "openai"
+          }
+        },
+        {
+          "id": "ergo",
+          "name": "Amazon Ergo",
+          "reasoning": true,
+          "input": ["text"],
+          "contextWindow": 1000000,
+          "cost": { "input": 0.15, "output": 0.60, "cacheRead": 0.003, "cacheWrite": 0 },
+          "compat": {
+            "supportsDeveloperRole": false,
+            "maxTokensField": "max_tokens",
+            "supportsReasoningEffort": true,
+            "thinkingFormat": "openai"
+          }
+        }
+      ]
+    }
+  }
+}
