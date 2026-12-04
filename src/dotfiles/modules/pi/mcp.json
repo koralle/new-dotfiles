@@ -18,6 +18,14 @@
     "context7": {
       "url": "https://mcp.context7.com/mcp",
       "exposure": "direct"
+    },
+    "react-aria": {
+      "command": "pnpm",
+      "args": [
+        "dlx",
+        "@react-aria/mcp@latest"
+      ],
+      "description": "React Aria Components and hooks documentation: search/read install, props, and accessibility guidance"
     }
   }
 }
