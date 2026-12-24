@@ -24,13 +24,14 @@ url = "https://github.com/tursodatabase/turso-cli/releases/download/v1.0.34/turs
 url_api = "https://api.github.com/repos/tursodatabase/turso-cli/releases/assets/620008690"
 
 [[tools.bun]]
-version = "1.4.5"
+version = "1.5.0"
 backend = "core:bun"
 specifiers = ["latest"]
 
 [tools.bun."platforms.macos-arm64"]
-checksum = "sha256:b5d6bc2e13caf14e57c89661e89efd073ff16165b41bfe43882616410609cd10"
-url = "https://github.com/oven-sh/bun/releases/download/bun-v1.4.5/bun-darwin-aarch64.zip"
+checksum = "sha256:f194c2c97c18cf3b1e55b5be86bcc6f31d8fb614e196da266986df44027e6e67"
+url = "https://github.com/oven-sh/bun/releases/download/bun-v1.5.0/bun-darwin-aarch64.zip"
+url_api = "https://api.github.com/repos/oven-sh/bun/releases/assets/900958532"
 
 [[tools."cargo:bat"]]
 version = "0.26.1"
