@@ -73,7 +73,7 @@ backend = "cargo:zoxide"
 specifiers = ["0.10.0"]
 
 [[tools.deno]]
-version = "2.9.9"
+version = "2.9.10"
 backend = "core:deno"
 specifiers = ["latest"]
 
