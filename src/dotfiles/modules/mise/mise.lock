@@ -5,7 +5,10 @@ lockfile_version = 2
 [[tools.age]]
 version = "1.4.0"
 backend = "aqua:FiloSottile/age"
-specifiers = ["latest"]
+specifiers = [
+    "1.4.0",
+    "latest",
+]
 
 [tools.age."platforms.macos-arm64"]
 checksum = "sha256:4df1e454ac5385da12332df159e74c1c834cd59aac80dc084d0dcac3a9ce4876"
@@ -16,7 +19,10 @@ provenance = "github-attestations"
 [[tools."aqua:tursodatabase/turso-cli"]]
 version = "1.0.34"
 backend = "aqua:tursodatabase/turso-cli"
-specifiers = ["latest"]
+specifiers = [
+    "1.0.34",
+    "latest",
+]
 
 [tools."aqua:tursodatabase/turso-cli"."platforms.macos-arm64"]
 checksum = "sha256:b182a192dbb9b5f4f150430efeefca1b1185bdead789d1b55ae6aa73e83838c3"
@@ -24,13 +30,16 @@ url = "https://github.com/tursodatabase/turso-cli/releases/download/v1.0.34/turs
 url_api = "https://api.github.com/repos/tursodatabase/turso-cli/releases/assets/620008690"
 
 [[tools.bun]]
-version = "1.4.5"
+version = "1.5.0"
 backend = "core:bun"
-specifiers = ["latest"]
+specifiers = [
+    "1.5.0",
+    "latest",
+]
 
 [tools.bun."platforms.macos-arm64"]
-checksum = "sha256:b5d6bc2e13caf14e57c89661e89efd073ff16165b41bfe43882616410609cd10"
-url = "https://github.com/oven-sh/bun/releases/download/bun-v1.4.5/bun-darwin-aarch64.zip"
+checksum = "sha256:f194c2c97c18cf3b1e55b5be86bcc6f31d8fb614e196da266986df44027e6e67"
+url = "https://github.com/oven-sh/bun/releases/download/bun-v1.5.0/bun-darwin-aarch64.zip"
 
 [[tools."cargo:bat"]]
 version = "0.26.1"
@@ -46,11 +55,6 @@ specifiers = ["0.23.5"]
 version = "10.5.0"
 backend = "cargo:fd-find"
 specifiers = ["10.5.0"]
-
-[[tools."cargo:https://github.com/rtk-ai/rtk"]]
-version = "tag:v0.45.0"
-backend = "cargo:https://github.com/rtk-ai/rtk"
-specifiers = ["tag:v0.45.0"]
 
 [[tools."cargo:just"]]
 version = "1.59.0"
@@ -73,58 +77,61 @@ backend = "cargo:zoxide"
 specifiers = ["0.10.0"]
 
 [[tools.deno]]
-version = "2.9.9"
+version = "2.9.10"
 backend = "core:deno"
-specifiers = ["latest"]
+specifiers = [
+    "2.9.10",
+    "latest",
+]
 
 [tools.deno."platforms.macos-arm64"]
-checksum = "sha256:f8ef0f6142abfdfed75eecd5fab7acc6a324ab3424a85c8b38dd4ad877dc7371"
-url = "https://dl.deno.land/release/v2.9.9/deno-aarch64-apple-darwin.zip"
+checksum = "sha256:f7fde3590b5f576a51e938fa02aa4dd84765f7056afe5dd525531715f048cd6f"
+url = "https://dl.deno.land/release/v2.9.10/deno-aarch64-apple-darwin.zip"
 
 [[tools."github:betterleaks/betterleaks"]]
-version = "1.9.0"
+version = "2.0.3"
 backend = "github:betterleaks/betterleaks"
-specifiers = ["1.9.0"]
+specifiers = ["2.0.3"]
 
 [tools."github:betterleaks/betterleaks"."platforms.macos-arm64"]
-checksum = "sha256:83dd7eaab13d44a1e8e347a17064cdef153a1478db473276d41b38d55613d3f2"
-url = "https://github.com/betterleaks/betterleaks/releases/download/v1.9.0/betterleaks_1.9.0_darwin_arm64.tar.gz"
-url_api = "https://api.github.com/repos/betterleaks/betterleaks/releases/assets/599108927"
+checksum = "sha256:66b4ee570aeb0a8183503c89f39c5f619a526756ddc07ceaf67e7903754b7fce"
+url = "https://github.com/betterleaks/betterleaks/releases/download/v2.0.3/betterleaks_2.0.3_darwin_arm64.tar.gz"
+url_api = "https://api.github.com/repos/betterleaks/betterleaks/releases/assets/891866110"
 provenance = "github-attestations"
 
 [[tools."github:cli/cli"]]
-version = "2.102.0"
+version = "2.108.0"
 backend = "github:cli/cli"
-specifiers = ["2.102.0"]
+specifiers = ["2.108.0"]
 
 [tools."github:cli/cli"."platforms.macos-arm64"]
-checksum = "sha256:da922c20d1792e5b2cbf375593d7a658acf034c12c84e007e71c76ef959c337e"
-url = "https://github.com/cli/cli/releases/download/v2.102.0/gh_2.102.0_macOS_arm64.zip"
-url_api = "https://api.github.com/repos/cli/cli/releases/assets/599854720"
+checksum = "sha256:1d64e18a3b08c9c22109179b4c7e71efee59851afdcf36a67f0dbedbb77dc509"
+url = "https://github.com/cli/cli/releases/download/v2.108.0/gh_2.108.0_macOS_arm64.zip"
+url_api = "https://api.github.com/repos/cli/cli/releases/assets/892606479"
 provenance = "github-attestations"
 
 [[tools."github:cloudflare/cloudflared"]]
-version = "2026.10.1"
+version = "2026.12.2"
 backend = "github:cloudflare/cloudflared"
-specifiers = ["2026.10.1"]
+specifiers = ["2026.12.2"]
 
 [tools."github:cloudflare/cloudflared"."platforms.macos-arm64"]
-checksum = "sha256:647615df99d49cd179ea5e13ef760b9bbfb33630f6ae62f87e33dfadda60adcc"
-url = "https://github.com/cloudflare/cloudflared/releases/download/2026.10.1/cloudflared-darwin-arm64.tgz"
-url_api = "https://api.github.com/repos/cloudflare/cloudflared/releases/assets/644587372"
+checksum = "sha256:9a01239dc2fbdb1af4b7ea7230db612069ae2e6a2ca4466ee70e18b04b7156e3"
+url = "https://github.com/cloudflare/cloudflared/releases/download/2026.12.2/cloudflared-darwin-arm64.tgz"
+url_api = "https://api.github.com/repos/cloudflare/cloudflared/releases/assets/896956640"
 
 [[tools."github:google-antigravity/antigravity-cli"]]
-version = "1.5.12"
+version = "1.6.5"
 backend = "github:google-antigravity/antigravity-cli"
-specifiers = ["1.5.12"]
+specifiers = ["1.6.5"]
 
 [tools."github:google-antigravity/antigravity-cli".options]
 asset_pattern = "agy_cli_mac_arm64.tar.gz"
 
 [tools."github:google-antigravity/antigravity-cli"."platforms.macos-arm64"]
-checksum = "sha256:fa2bb0e6646db70e6610ed41382f9ff23e260b8f649427c4ef1361aaa8a8dbcb"
-url = "https://github.com/google-antigravity/antigravity-cli/releases/download/1.5.12/agy_cli_mac_arm64.tar.gz"
-url_api = "https://api.github.com/repos/google-antigravity/antigravity-cli/releases/assets/765573527"
+checksum = "sha256:f90ba4354af22903ceb09fa1ff134eda3ec96613510a7fdd65391550d71c531e"
+url = "https://github.com/google-antigravity/antigravity-cli/releases/download/1.6.5/agy_cli_mac_arm64.tar.gz"
+url_api = "https://api.github.com/repos/google-antigravity/antigravity-cli/releases/assets/962508790"
 
 [[tools."github:junegunn/fzf"]]
 version = "0.74.5"
@@ -150,7 +157,10 @@ provenance = "github-attestations"
 [[tools.java]]
 version = "temurin-25.0.5.1+2.0.LTS"
 backend = "core:java"
-specifiers = ["temurin-25"]
+specifiers = [
+    "temurin-25",
+    "temurin-25.0.5.1+2.0.LTS",
+]
 
 [tools.java."platforms.macos-arm64"]
 checksum = "sha256:248353ea41be39d5d2c1c67c7ce0ae4d1668966aacd0c5308464bc1be42f677b"
@@ -159,7 +169,10 @@ url = "https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25.0
 [[tools.libsql-server]]
 version = "0.24.32"
 backend = "github:tursodatabase/libsql"
-specifiers = ["latest"]
+specifiers = [
+    "0.24.32",
+    "latest",
+]
 
 [tools.libsql-server.options]
 version_prefix = "libsql-server-v"
@@ -172,25 +185,31 @@ url_api = "https://api.github.com/repos/tursodatabase/libsql/releases/assets/229
 [[tools.node]]
 version = "24.24.0"
 backend = "core:node"
-specifiers = ["lts"]
+specifiers = [
+    "24.24.0",
+    "lts",
+]
 
 [tools.node."platforms.macos-arm64"]
 checksum = "sha256:a729e07b7a04780eaf657544ab0a6d6c25a64a06f835cbc4caf50d9fe4126e14"
 url = "https://nodejs.org/dist/v24.24.0/node-v24.24.0-darwin-arm64.tar.gz"
 
 [[tools.node]]
-version = "26.15.0"
+version = "26.15.1"
 backend = "core:node"
-specifiers = ["latest"]
+specifiers = [
+    "26.15.1",
+    "latest",
+]
 
 [tools.node."platforms.macos-arm64"]
-checksum = "sha256:6de622de10ad1bd66a25d6d5d9cef09aafc9b9985a79e83dfa0d52f0c93be406"
-url = "https://nodejs.org/dist/v26.15.0/node-v26.15.0-darwin-arm64.tar.gz"
+checksum = "sha256:61736b6519adcc3142aba5a7cffe0763cd750f96b58a27ea4c95f109d9fe6515"
+url = "https://nodejs.org/dist/v26.15.1/node-v26.15.1-darwin-arm64.tar.gz"
 
 [[tools."npm:@antfu/ni"]]
-version = "30.6.0"
+version = "30.7.0"
 backend = "npm:@antfu/ni"
-specifiers = ["30.6.0"]
+specifiers = ["30.7.0"]
 
 [[tools."npm:@astrojs/language-server"]]
 version = "2.17.3"
@@ -198,27 +217,25 @@ backend = "npm:@astrojs/language-server"
 specifiers = ["2.17.3"]
 
 [[tools."npm:@earendil-works/pi-coding-agent"]]
-version = "1.10.0"
+version = "1.12.0"
 backend = "npm:@earendil-works/pi-coding-agent"
-specifiers = ["latest"]
+specifiers = [
+    "1.12.0",
+    "latest",
+]
 
 [tools."npm:@earendil-works/pi-coding-agent".options]
 bun_args = "--trust"
 
 [[tools."npm:@pranshuparmar/witr"]]
-version = "0.3.4"
+version = "0.5.0"
 backend = "npm:@pranshuparmar/witr"
-specifiers = ["0.3.4"]
-
-[[tools."npm:@vtsls/language-server"]]
-version = "0.3.0"
-backend = "npm:@vtsls/language-server"
-specifiers = ["0.3.0"]
+specifiers = ["0.5.0"]
 
 [[tools."npm:ctx7"]]
-version = "0.11.1"
+version = "0.13.9"
 backend = "npm:ctx7"
-specifiers = ["0.11.1"]
+specifiers = ["0.13.9"]
 
 [[tools."npm:fish-lsp"]]
 version = "1.1.5"
@@ -241,9 +258,9 @@ backend = "npm:opencode-ai"
 specifiers = ["1.19.6"]
 
 [[tools."npm:tsrs"]]
-version = "7.1.0-rc.5"
+version = "7.1.0"
 backend = "npm:tsrs"
-specifiers = ["7.1.0-rc.5"]
+specifiers = ["7.1.0"]
 
 [[tools."npm:yaml-language-server"]]
 version = "2.0.0"
@@ -261,14 +278,14 @@ url = "https://github.com/pypa/pipx/releases/download/1.16.5/pipx.pyz"
 url_api = "https://api.github.com/repos/pypa/pipx/releases/assets/494385308"
 
 [[tools.pnpm]]
-version = "12.23.0"
+version = "12.31.0"
 backend = "aqua:pnpm/pnpm"
-specifiers = ["12.23.0"]
+specifiers = ["12.31.0"]
 
 [tools.pnpm."platforms.macos-arm64"]
-checksum = "sha256:52bb314bf0d48928fc15126ccce42aa199275e29018bef112a04ae8acdcaaf14"
-url = "https://github.com/pnpm/pnpm/releases/download/v12.23.0/pnpm-darwin-arm64.tar.gz"
-url_api = "https://api.github.com/repos/pnpm/pnpm/releases/assets/779077158"
+checksum = "sha256:c8163d4856716a7bd40c0048901d6203e139da62bc113339182fdfdeed9270f9"
+url = "https://github.com/pnpm/pnpm/releases/download/v12.31.0/pnpm-darwin-arm64.tar.gz"
+url_api = "https://api.github.com/repos/pnpm/pnpm/releases/assets/937693178"
 provenance = "github-attestations"
 
 [[tools.python]]
@@ -282,6 +299,9 @@ url = "https://github.com/astral-sh/python-build-standalone/releases/download/20
 provenance = "github-attestations"
 
 [[tools.rust]]
-version = "nightly-2026-09-21"
+version = "nightly-2026-12-27"
 backend = "core:rust"
-specifiers = ["nightly"]
+specifiers = [
+    "nightly",
+    "nightly-2026-12-27",
+]

@@ -8,7 +8,7 @@ experimental = true
 credential_command = 'gh auth token --hostname "$MISE_CREDENTIAL_HOST"'
 
 [tools]
-age = 'latest'
-"aqua:tursodatabase/turso-cli" = "latest"
-libsql-server = { version = "latest", version_prefix = "libsql-server-v" }
+age = '1.4.0'
+"aqua:tursodatabase/turso-cli" = "1.0.34"
+libsql-server = { version = "0.24.32", version_prefix = "libsql-server-v" }
 
