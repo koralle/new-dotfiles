@@ -8,7 +8,7 @@
     "{\"source\":\"git:github.com/isashi/awesome-pi-themes@v1.2.19\",\"scope\":\"user\"}": "1.2.19",
     "{\"source\":\"git:github.com/nicobailon/pi-web-access@v0.41.0\",\"scope\":\"user\"}": "0.41.0"
   },
-  "lastChangelogVersion": "1.10.0",
+  "lastChangelogVersion": "1.12.0",
   "modelThinkingLevels": {
     "opencode-go/deepseek-v4.1-flash": "max"
   },
