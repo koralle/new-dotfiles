@@ -12,17 +12,4 @@ vim.g.loaded_tarPlugin = 1
 vim.g.loaded_tar = 1
 
 require("config")
-require("config.lazy")
 require("lsp")
-
--- ファイルタイプの自動検出
--- https://zenn.dev/vim_jp/articles/fad47dfb5fcd09
-vim.filetype.add({
-  pattern = {
-    ["gitconfig"] = "gitconfig",
-    ["compose.*%.ya?ml"] = "yaml.docker-compose",
-    ["docker%-compose.*%.ya?ml"] = "yaml.docker-compose",
-    [".*/%.github/workflows/.*%.ya?ml"] = "yaml.github-actions",
-    [".commitlintrc"] = "json",
-  },
-})

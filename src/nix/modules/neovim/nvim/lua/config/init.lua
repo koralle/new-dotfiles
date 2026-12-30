@@ -40,6 +40,3 @@ vim.opt.expandtab = true
 vim.opt.autoindent = true
 vim.opt.smartindent = true
 vim.opt.swapfile = false
-
---- autocmdの設定
-require("config.autocmd")

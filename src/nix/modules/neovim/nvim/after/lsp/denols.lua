@@ -5,6 +5,5 @@ return {
     "deno.jsonc",
     "deps.ts",
   },
-  workspace_required = true,
-  capabilities = require("ddc_source_lsp").make_client_capabilities(),
+  workspace_required = true
 }

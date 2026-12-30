@@ -9,8 +9,6 @@ vim.lsp.config("yamlls", {
 })
 
 ---@type vim.lsp.Config
-local server = {
-  capabilities = require("ddc_source_lsp").make_client_capabilities(),
-}
+local server = {}
 
 return server
