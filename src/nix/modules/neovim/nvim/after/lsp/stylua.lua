@@ -1,6 +1,5 @@
 ---@type vim.lsp.Config
 return {
-  capabilities = require("ddc_source_lsp").make_client_capabilities(),
   on_attach = function(client, bufnr)
     if client.server_capabilities.documentFormattingProvider then
       vim.api.nvim_create_autocmd("BufWritePre", {

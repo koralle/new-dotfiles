@@ -12,6 +12,5 @@ return {
         library = vim.api.nvim_get_runtime_file("", true),
       },
     },
-  },
-  capabilities = require("ddc_source_lsp").make_client_capabilities(),
+  }
 }
