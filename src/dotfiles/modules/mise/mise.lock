@@ -57,9 +57,9 @@ backend = "cargo:fd-find"
 specifiers = ["10.5.0"]
 
 [[tools."cargo:just"]]
-version = "1.59.0"
+version = "1.60.0"
 backend = "cargo:just"
-specifiers = ["1.59.0"]
+specifiers = ["1.60.0"]
 
 [[tools."cargo:ripgrep"]]
 version = "15.2.0"
