@@ -1,14 +1,25 @@
 {
   "defaultModel": "deepseek-v4.1-flash",
   "defaultProvider": "opencode-go",
+  "extensionChangelogVersions": {
+    "{\"source\":\"npm:pi-context-view\",\"scope\":\"user\"}": "0.11.1",
+    "{\"source\":\"npm:pi-lens\",\"scope\":\"user\"}": "4.9.1",
+    "{\"source\":\"npm:pi-subagents\",\"scope\":\"user\"}": "0.91.0"
+  },
   "lastChangelogVersion": "1.12.0",
   "modelThinkingLevels": {
     "opencode-go/deepseek-v4.1-flash": "max"
   },
   "npmCommand": [
-    "npm"
+    "pnpm"
   ],
   "packages": [
+    "npm:@upstash/context7-pi",
+    "npm:pi-context-view",
+    "npm:pi-lens",
+    "npm:cc-safety-net",
+    "npm:pi-subagents",
+    "npm:pi-goal-x",
     "/Users/koralle/.vibe-island/pi-extension"
   ],
   "quietStartup": true

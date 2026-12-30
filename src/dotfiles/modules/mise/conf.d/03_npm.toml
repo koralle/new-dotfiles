@@ -31,3 +31,5 @@ npm.package_manager = 'bun'
 'npm:ctx7' = '0.13.9'
 
 'npm:tsrs' = '7.1.0'
+
+'npm:@bitwarden/cli' = 'latest'

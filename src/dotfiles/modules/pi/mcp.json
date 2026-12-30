@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "fileSystem": {
+      "command": "pnpm",
+      "args": [
+        "dlx",
+        "@modelcontextprotocol/server-filesystem",
+        "."
+      ]
+    },
+    "ui-pocket": {
+      "url": "https://www.ui-pocket.com/api/mcp",
+      "description": "UI Pocket — UIデザインギャラリー（アプリUIの参考例の検索）"
+    }
+  }
+}

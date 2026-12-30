@@ -4,4 +4,4 @@
 
 # mise
 src/dotfiles/modules/mise/env.toml
-
+node_modules

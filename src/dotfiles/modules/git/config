@@ -4,3 +4,10 @@
 [user]
 	email = koralle+github@koralle-mgmg.com
 	name = koralle
+	signingkey = /Users/koralle/.ssh/id_github_ecdsa.pub
+[gpg]
+	format = ssh
+[commit]
+	gpgsign = true
+[gpg "ssh"]
+	allowedSignersFile = /Users/koralle/.ssh/allowed_signers

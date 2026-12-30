@@ -1,0 +1,7 @@
+catalogMode: strict
+trustLockfile: true
+saveExact: true
+engineStrict: true
+minimumReleaseAge: 4320
+
+registry: https://npm.flatt.tech/

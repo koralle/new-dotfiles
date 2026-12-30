@@ -11,6 +11,24 @@
         { "id": "kimi-k3.2-flash",     "input": ["text", "image"], "reasoning": true, "contextWindow": 1048576 }
       ]
     },
+    "routerplus": {
+      "baseUrl": "https://api.routerplus.com/v1",
+      "api": "openai-completions",
+      "models": [
+        {
+          "id": "routerplus/deepseek-v4.1-flash-1214",
+          "name": "DeepSeek V4.1 Flash 1214 (RouterPlus Pass)",
+          "reasoning": true,
+          "input": ["text", "image"],
+          "contextWindow": 1040000,
+          "maxTokens": 128000,
+          "compat": {
+            "thinkingFormat": "deepseek",
+            "requiresReasoningContentOnAssistantMessages": true
+          }
+        }
+      ]
+    },
     "ollama-cloud": {
       "name": "Ollama Cloud",
       "baseUrl": "https://ollama.com/v1",
