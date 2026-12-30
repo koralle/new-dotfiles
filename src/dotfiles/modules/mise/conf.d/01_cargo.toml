@@ -4,7 +4,7 @@
 "cargo:zoxide" = "0.10.0"
 "cargo:fd-find" = "10.5.0"
 "cargo:ripgrep" = "15.2.0"
-"cargo:bat" = "0.26.1"
+"cargo:bat" = "0.27.0"
 "cargo:eza" = "0.23.5"
 "cargo:starship" = "1.27.0"
 
