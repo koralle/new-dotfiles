@@ -1,6 +1,6 @@
 [tools]
 # awesome tools installed by cargo
-"cargo:just" = "1.59.0"
+"cargo:just" = "1.60.0"
 "cargo:zoxide" = "0.10.0"
 "cargo:fd-find" = "10.5.0"
 "cargo:ripgrep" = "15.2.0"
