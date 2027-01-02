@@ -3,11 +3,12 @@
   networking = {
     hostName = "${username}-macbookair";
     localHostName = "${username}-mac";
+    computerName = "${username}-macbookair";
 
     knownNetworkServices = [
       "Wi-Fi"
-      "Ethernet Adaptor"
-      "Thunderbolt Ethernet"
+      "USB 10/100/1000 LAN"
+      "Thunderbolt Bridge"
     ];
 
     dns = [

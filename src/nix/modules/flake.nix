@@ -9,12 +9,6 @@
     ./neovim/flake.nix
   ];
 
-  programs = {
-    home-manager = {
-      enable = true;
-    };
-  };
-
   home = {
     username = username;
     homeDirectory = "/Users/${username}";
@@ -26,6 +20,12 @@
 
       # https://fishshell.com/
       fish
+
+      # https://github.com/nix-community/nixd
+      nixd
+
+      # https://github.com/NixOS/nixfmt
+      nixfmt
     ];
   };
 }

@@ -6,9 +6,6 @@ experimental = true
 "~/.dotfiles" = "src/dotfiles"
 "~/.zshrc" = "src/dotfiles/modules/zsh/zshrc"
 
-# Ghostty
-"~/.config/ghostty/config" = "src/dotfiles/modules/ghostty/config"
-
 # Herdr
 "~/.config/herdr/config.toml" = "src/dotfiles/modules/herdr/config.toml"
 
