@@ -76,10 +76,6 @@
     {
       darwinConfigurations."koralle-macbookair" = nix-darwin.lib.darwinSystem {
         inherit system;
-        pkgs = import nixpkgs {
-          inherit system;
-          overlays = [ ];
-        };
 
         specialArgs = {
           inherit username;
@@ -99,18 +95,6 @@
                 "nikitabobko/homebrew-tap" = homebrew-tap;
               };
               mutableTaps = true;
-
-              trust = {
-                taps = [
-                  "docker/tap"
-                  "caezium/tap"
-                  "tursodatabase/tap"
-                  "libsql/sqld"
-                  "rtk-ai/tap"
-                  "k1low/tap"
-                  "xcodesorg/made"
-                ];
-              };
             };
           }
 

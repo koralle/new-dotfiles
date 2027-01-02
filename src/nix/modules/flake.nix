@@ -9,12 +9,6 @@
     ./neovim/flake.nix
   ];
 
-  programs = {
-    home-manager = {
-      enable = true;
-    };
-  };
-
   home = {
     username = username;
     homeDirectory = "/Users/${username}";

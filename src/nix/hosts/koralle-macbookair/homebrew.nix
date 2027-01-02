@@ -10,16 +10,6 @@
     };
 
     brews = [
-      # GitHub CLI
-      # https://cli.github.com/
-      "gh"
-
-      # betterleaks
-      # https://github.com/betterleaks/betterleaks
-      "betterleaks"
-
-      "age"
-
       # Varlock
       # https://varlock.dev/
       "dmno-dev/tap/varlock"
@@ -52,10 +42,6 @@
         # Zed
         # https://github.com/zed-industries/zed
         name = "zed";
-      }
-      {
-        # Tailscale
-        name = "tailscale-app";
       }
       {
         # Brave
