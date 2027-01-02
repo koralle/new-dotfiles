@@ -1,5 +1,5 @@
 [tools]
-"rust" = { version = "nightly-2026-12-27" }
+"rust" = { version = "nightly-2027-01-02" }
 "node" = ["26.15.1", "24.24.0"]
 "deno" = "2.9.10"
 "bun" = "1.5.0"
